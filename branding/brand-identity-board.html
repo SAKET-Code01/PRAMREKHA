@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PRAMREKHA — Brand Identity &amp; Visual Architecture (Proposed)</title>
+<style>
+  :root {
+    --slate: #142538;
+    --obsidian: #0E1722;
+    --brass: #A37B3E;
+    --brass-text: #87622A;
+    --brass-light: #CFA86A;
+    --vellum: #FAF7F2;
+    --ink: #1C1917;
+    --muted: #57534E;
+    --card: #FFFFFF;
+    --border: #E2DDD2;
+    --teal: #2D6A7A;
+    --vermilion: #C24A32;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--vellum);
+    color: var(--ink);
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.45;
+  }
+  .topbar {
+    background: var(--slate);
+    color: var(--vellum);
+    padding: 20px 36px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-bottom: 2px solid var(--brass-light);
+  }
+  .topbar h1 {
+    margin: 0;
+    font-family: 'IBM Plex Serif', Georgia, serif;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .topbar .meta {
+    margin-top: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--brass-light);
+  }
+  .container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 24px 28px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px 26px;
+  }
+  .panel-title {
+    margin: 0 0 16px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--slate);
+  }
+  .two-col {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 20px;
+  }
+  .stack-sm { display: flex; flex-direction: column; gap: 14px; }
+  .lockup-grid-vert {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .square-grid {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .sq-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .scale-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    gap: 18px;
+    flex-wrap: nowrap;
+    padding-top: 4px;
+  }
+  .swatch-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .swatch-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .swatch-box {
+    height: 52px;
+    border-radius: 10px;
+    border: 1px solid rgba(28, 25, 23, 0.12);
+  }
+  .swatch-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .swatch-role {
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .type-block { margin-bottom: 14px; }
+  .type-label {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+  .type-serif {
+    font-family: 'IBM Plex Serif', Georgia, serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .type-sans {
+    font-size: 14px;
+    color: var(--ink);
+  }
+  .type-mono {
+    font-family: 'IBM Plex Mono', Consolas, monospace;
+    font-size: 12px;
+    color: var(--slate);
+    letter-spacing: 0.04em;
+  }
+  .guardrail {
+    margin-top: 12px;
+    background: var(--vellum);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 12px;
+  }
+  .guardrail strong {
+    display: block;
+    color: var(--slate);
+    margin-bottom: 3px;
+  }
+  img.svg-fluid { width: 100%; height: auto; display: block; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <svg width="54" height="54" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Emblem — Dark Surface (Proposed)</title>
+  <g fill="none" stroke="#FAF7F2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+    <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+  </g>
+  <g fill="none" stroke="#CFA86A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+    <path d="M 74 25 V 33 M 95 54 H 103"/>
+  </g>
+  <g fill="none" stroke="#FAF7F2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 43 87 V 41 H 63 L 71 49"/>
+    <path d="M 43 60 H 67"/>
+    <path d="M 54 74 H 86"/>
+  </g>
+  <path fill="#CFA86A" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+  <path d="M 54 86 H 74" fill="none" stroke="#CFA86A" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
+    <div>
+      <h1>Pramrekha — Brand Identity &amp; Visual Architecture</h1>
+      <div class="meta">PRAMAAN (PROOF) + REKHA (TRACE LINE) &middot; EVIDENCE BEFORE VERDICT &middot; PROPOSED DRAFT</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 01 Anatomy Diagram -->
+    <section class="panel" style="padding: 0; overflow: hidden; border: none; background: transparent;">
+      <svg class="svg-fluid" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Emblem Anatomy and Purpose Encoding (Proposed)</title>
+  <rect width="960" height="540" rx="16" fill="#FFFFFF" stroke="#E2DDD2" stroke-width="1.5"/>
+
+  <!-- Subtle Blueprint Drafting Grid centered behind emblem (center 480, 275) -->
+  <g stroke="#E9E4D8" stroke-width="1">
+    <line x1="330" y1="120" x2="630" y2="120"/>
+    <line x1="330" y1="180" x2="630" y2="180"/>
+    <line x1="330" y1="240" x2="630" y2="240"/>
+    <line x1="330" y1="300" x2="630" y2="300"/>
+    <line x1="330" y1="360" x2="630" y2="360"/>
+    <line x1="330" y1="420" x2="630" y2="420"/>
+    <line x1="360" y1="100" x2="360" y2="440"/>
+    <line x1="420" y1="100" x2="420" y2="440"/>
+    <line x1="480" y1="100" x2="480" y2="440"/>
+    <line x1="540" y1="100" x2="540" y2="440"/>
+    <line x1="600" y1="100" x2="600" y2="440"/>
+  </g>
+
+  <!-- Section Header -->
+  <text x="36" y="46" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" fill="#142538">01  EMBLEM ANATOMY &amp; PURPOSE ENCODING</text>
+
+  <!-- Blown-up Emblem (scale 2.3x -> 294x294, positioned at 333, 128; center = 480, 275) -->
+  <g transform="translate(333 128) scale(2.3)">
+    <g fill="none" stroke="#142538" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+      <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+    </g>
+    <g fill="none" stroke="#A37B3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+      <path d="M 74 25 V 33 M 95 54 H 103"/>
+    </g>
+    <g fill="none" stroke="#142538" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 43 87 V 41 H 63 L 71 49"/>
+      <path d="M 43 60 H 67"/>
+      <path d="M 54 74 H 86"/>
+    </g>
+    <path fill="#A37B3E" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+    <path d="M 54 86 H 74" fill="none" stroke="#A37B3E" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Callout Leader Lines (coordinates mapped from 333 + x*2.3, 128 + y*2.3) -->
+  <g fill="none" stroke="#A37B3E" stroke-width="1.2">
+    <!-- 1. Datum Containment Frame & Vernier Ticks (top-left chamfer ~ 388, 183) -->
+    <polyline points="268,142 342,142 388,183"/>
+    <!-- 2. Provenance Spine & Document Folio (43,52 -> 432, 248) -->
+    <polyline points="268,262 365,262 432,262"/>
+    <!-- 3. Dual-Claim Evidence Ledger (54,74 -> 457, 298 & 64,86 -> 480, 326) -->
+    <polyline points="268,382 378,382 464,326"/>
+    <!-- 4. The Honest Gap (open portal ~ 558, 198) -->
+    <polyline points="692,142 615,142 555,204"/>
+    <!-- 5. Open Verification Rail & Witness Stops (74,29 -> 503, 195) -->
+    <polyline points="692,232 615,232 560,252"/>
+    <!-- 6. Brass Comparability Gate Fulcrum (right vertex ~ 530, 266) -->
+    <polyline points="692,322 605,322 532,266"/>
+    <!-- 7. Inner Verification Perimeter (bottom rail 80,99 -> 517, 356) -->
+    <polyline points="692,418 595,418 517,356"/>
+  </g>
+
+  <!-- Target Anchor Dots -->
+  <g fill="#A37B3E">
+    <circle cx="388" cy="183" r="3"/>
+    <circle cx="432" cy="262" r="3"/>
+    <circle cx="464" cy="326" r="3"/>
+    <circle cx="555" cy="204" r="3"/>
+    <circle cx="560" cy="252" r="3"/>
+    <circle cx="532" cy="266" r="3"/>
+    <circle cx="517" cy="356" r="3"/>
+  </g>
+
+  <!-- Left Column Callouts -->
+  <g font-family="'Inter', 'Segoe UI', sans-serif">
+    <text x="36" y="138" font-size="13" font-weight="700" fill="#1C1917">1. Datum Containment Frame</text>
+    <text x="36" y="156" font-size="11.5" fill="#525252">Orthographic square boundary with</text>
+    <text x="36" y="171" font-size="11.5" fill="#525252">ISO/ASME-style vernier datum ticks</text>
+
+    <text x="36" y="256" font-size="13" font-weight="700" fill="#1C1917">2. Provenance Spine &amp; Folio</text>
+    <text x="36" y="274" font-size="11.5" fill="#525252">Vertical &apos;P&apos; stem + chamfered sheet</text>
+    <text x="36" y="289" font-size="11.5" fill="#525252">anchoring claims to SHA-256 locators</text>
+
+    <text x="36" y="376" font-size="13" font-weight="700" fill="#1C1917">3. Dual-Claim Evidence Ledger</text>
+    <text x="36" y="394" font-size="11.5" fill="#525252">Stepped bars preserving raw claim</text>
+    <text x="36" y="409" font-size="11.5" fill="#525252">and normalized lineage side by side</text>
+  </g>
+
+  <!-- Right Column Callouts -->
+  <g font-family="'Inter', 'Segoe UI', sans-serif">
+    <text x="704" y="138" font-size="13" font-weight="700" fill="#1C1917">4. The Honest Gap</text>
+    <text x="704" y="156" font-size="11.5" fill="#525252">Deliberate upper-right portal:</text>
+    <text x="704" y="171" font-size="11.5" fill="#525252">abstain as UNRESOLVED when unsure</text>
+
+    <text x="704" y="226" font-size="13" font-weight="700" fill="#1C1917">5. Witness Terminal Stops</text>
+    <text x="704" y="244" font-size="11.5" fill="#525252">Perpendicular drafting stops holding</text>
+    <text x="704" y="259" font-size="11.5" fill="#525252">closure open until gate checks pass</text>
+
+    <text x="704" y="316" font-size="13" font-weight="700" fill="#1C1917">6. Comparability Gate Fulcrum</text>
+    <text x="704" y="334" font-size="11.5" fill="#525252">Hollow brass diamond testing unit,</text>
+    <text x="704" y="349" font-size="11.5" fill="#525252">time, identity, and scope prerequisites</text>
+
+    <text x="704" y="412" font-size="13" font-weight="700" fill="#1C1917">7. Brass Verification Rail</text>
+    <text x="704" y="430" font-size="11.5" fill="#525252">Separates raw ingested records from</text>
+    <text x="704" y="445" font-size="11.5" fill="#525252">reason-coded assessment &amp; review</text>
+  </g>
+</svg>
+    </section>
+
+    <!-- 02 Shape Lockups + 03 Scalability -->
+    <div class="two-col">
+      <section class="panel">
+        <h2 class="panel-title">02 Primary Product Lockups — Horizontal &amp; Vertical</h2>
+        <div class="stack-sm">
+          <svg class="svg-fluid" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Horizontal Lockup — Light (Proposed)</title>
+  <rect x="1.5" y="1.5" width="637" height="157" rx="16" fill="#FAF7F2" stroke="#DFD9CC" stroke-width="1.5"/>
+  <!-- Emblem (104x104 centered vertically at x=34, y=28) -->
+  <g transform="translate(34 28) scale(0.8125)">
+    <g fill="none" stroke="#142538" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+      <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+    </g>
+    <g fill="none" stroke="#A37B3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+      <path d="M 74 25 V 33 M 95 54 H 103"/>
+    </g>
+    <g fill="none" stroke="#142538" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 43 87 V 41 H 63 L 71 49"/>
+      <path d="M 43 60 H 67"/>
+      <path d="M 54 74 H 86"/>
+    </g>
+    <path fill="#A37B3E" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+    <path d="M 54 86 H 74" fill="none" stroke="#A37B3E" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <!-- Vertical Brass Divider -->
+  <line x1="168" y1="36" x2="168" y2="124" stroke="#A37B3E" stroke-width="1.5" stroke-opacity="0.8"/>
+  <!-- Editorial Serif Wordmark & Tracked Sans Descriptor -->
+  <text x="196" y="88" font-family="'IBM Plex Serif', Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" letter-spacing="-0.8" fill="#1C1917">Pramrekha</text>
+  <text x="198" y="116" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="3.6" fill="#142538">EVIDENCE BEFORE VERDICT</text>
+</svg>
+          <svg class="svg-fluid" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Horizontal Lockup — Dark (Proposed)</title>
+  <rect x="1.5" y="1.5" width="637" height="157" rx="16" fill="#142538" stroke="#243C56" stroke-width="1.5"/>
+  <!-- Emblem (104x104 centered vertically at x=34, y=28) -->
+  <g transform="translate(34 28) scale(0.8125)">
+    <g fill="none" stroke="#FAF7F2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+      <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+    </g>
+    <g fill="none" stroke="#CFA86A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+      <path d="M 74 25 V 33 M 95 54 H 103"/>
+    </g>
+    <g fill="none" stroke="#FAF7F2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 43 87 V 41 H 63 L 71 49"/>
+      <path d="M 43 60 H 67"/>
+      <path d="M 54 74 H 86"/>
+    </g>
+    <path fill="#CFA86A" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+    <path d="M 54 86 H 74" fill="none" stroke="#CFA86A" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <!-- Vertical Brass Divider -->
+  <line x1="168" y1="36" x2="168" y2="124" stroke="#CFA86A" stroke-width="1.5" stroke-opacity="0.8"/>
+  <!-- Editorial Serif Wordmark & Tracked Sans Descriptor -->
+  <text x="196" y="88" font-family="'IBM Plex Serif', Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" letter-spacing="-0.8" fill="#FAF7F2">Pramrekha</text>
+  <text x="198" y="116" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="3.6" fill="#CFA86A">EVIDENCE BEFORE VERDICT</text>
+</svg>
+          <div class="lockup-grid-vert">
+            <svg class="svg-fluid" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Vertical Lockup — Light (Proposed)</title>
+  <rect x="1.5" y="1.5" width="317" height="337" rx="18" fill="#FAF7F2" stroke="#DFD9CC" stroke-width="1.5"/>
+  <!-- Centered Emblem (140x140 at x=90, y=36) -->
+  <g transform="translate(90 36) scale(1.09375)">
+    <g fill="none" stroke="#142538" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+      <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+    </g>
+    <g fill="none" stroke="#A37B3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+      <path d="M 74 25 V 33 M 95 54 H 103"/>
+    </g>
+    <g fill="none" stroke="#142538" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 43 87 V 41 H 63 L 71 49"/>
+      <path d="M 43 60 H 67"/>
+      <path d="M 54 74 H 86"/>
+    </g>
+    <path fill="#A37B3E" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+    <path d="M 54 86 H 74" fill="none" stroke="#A37B3E" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <!-- Horizontal Brass Rule -->
+  <line x1="96" y1="198" x2="224" y2="198" stroke="#A37B3E" stroke-width="1.5" stroke-opacity="0.75"/>
+  <!-- Centered Wordmark & Subtitle -->
+  <text x="160" y="252" text-anchor="middle" font-family="'IBM Plex Serif', Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" letter-spacing="-0.6" fill="#1C1917">Pramrekha</text>
+  <text x="160" y="282" text-anchor="middle" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#142538">EVIDENCE BEFORE VERDICT</text>
+</svg>
+            <svg class="svg-fluid" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Vertical Lockup — Dark (Proposed)</title>
+  <rect x="1.5" y="1.5" width="317" height="337" rx="18" fill="#142538" stroke="#243C56" stroke-width="1.5"/>
+  <!-- Centered Emblem (140x140 at x=90, y=36) -->
+  <g transform="translate(90 36) scale(1.09375)">
+    <g fill="none" stroke="#FAF7F2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+      <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+    </g>
+    <g fill="none" stroke="#CFA86A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+      <path d="M 74 25 V 33 M 95 54 H 103"/>
+    </g>
+    <g fill="none" stroke="#FAF7F2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 43 87 V 41 H 63 L 71 49"/>
+      <path d="M 43 60 H 67"/>
+      <path d="M 54 74 H 86"/>
+    </g>
+    <path fill="#CFA86A" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+    <path d="M 54 86 H 74" fill="none" stroke="#CFA86A" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <!-- Horizontal Brass Rule -->
+  <line x1="96" y1="198" x2="224" y2="198" stroke="#CFA86A" stroke-width="1.5" stroke-opacity="0.75"/>
+  <!-- Centered Wordmark & Subtitle -->
+  <text x="160" y="252" text-anchor="middle" font-family="'IBM Plex Serif', Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" letter-spacing="-0.6" fill="#FAF7F2">Pramrekha</text>
+  <text x="160" y="282" text-anchor="middle" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#CFA86A">EVIDENCE BEFORE VERDICT</text>
+</svg>
+          </div>
+        </div>
+      </section>
+
+      <div class="stack-sm">
+        <section class="panel">
+          <h2 class="panel-title">03 Square Pattern &amp; Monochrome Marks</h2>
+          <div class="square-grid">
+            <div class="sq-item">
+              <svg width="84" height="84" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Emblem — Light Surface (Proposed)</title>
+  <g fill="none" stroke="#142538" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+    <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+  </g>
+  <g fill="none" stroke="#A37B3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+    <path d="M 74 25 V 33 M 95 54 H 103"/>
+  </g>
+  <g fill="none" stroke="#142538" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 43 87 V 41 H 63 L 71 49"/>
+    <path d="M 43 60 H 67"/>
+    <path d="M 54 74 H 86"/>
+  </g>
+  <path fill="#A37B3E" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+  <path d="M 54 86 H 74" fill="none" stroke="#A37B3E" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
+              <span>Square Emblem</span>
+            </div>
+            <div class="sq-item">
+              <svg width="84" height="84" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Square App Tile — Dark (Proposed)</title>
+  <rect x="2" y="2" width="124" height="124" rx="24" fill="#142538" stroke="#263D57" stroke-width="2"/>
+  <g transform="translate(12.8 12.8) scale(0.8)">
+    <g fill="none" stroke="#FAF7F2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="5"/>
+      <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.8"/>
+    </g>
+    <g fill="none" stroke="#CFA86A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+      <path d="M 74 25 V 33 M 95 54 H 103"/>
+    </g>
+    <g fill="none" stroke="#FAF7F2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 43 87 V 41 H 63 L 71 49"/>
+      <path d="M 43 60 H 67"/>
+      <path d="M 54 74 H 86"/>
+    </g>
+    <path fill="#CFA86A" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+    <path d="M 54 86 H 74" fill="none" stroke="#CFA86A" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
+              <span>Tile Dark</span>
+            </div>
+            <div class="sq-item">
+              <svg width="84" height="84" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Square App Tile — Light (Proposed)</title>
+  <rect x="2" y="2" width="124" height="124" rx="24" fill="#FAF7F2" stroke="#DDD6C7" stroke-width="2"/>
+  <g transform="translate(12.8 12.8) scale(0.8)">
+    <g fill="none" stroke="#142538" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="5"/>
+      <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.8"/>
+    </g>
+    <g fill="none" stroke="#A37B3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+      <path d="M 74 25 V 33 M 95 54 H 103"/>
+    </g>
+    <g fill="none" stroke="#142538" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 43 87 V 41 H 63 L 71 49"/>
+      <path d="M 43 60 H 67"/>
+      <path d="M 54 74 H 86"/>
+    </g>
+    <path fill="#A37B3E" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+    <path d="M 54 86 H 74" fill="none" stroke="#A37B3E" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
+              <span>Tile Light</span>
+            </div>
+            <div class="sq-item">
+              <svg width="84" height="84" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Emblem — Monochrome Charcoal Ink (Proposed)</title>
+  <g fill="none" stroke="#1C1917" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+    <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+    <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54" stroke-width="2.2"/>
+    <path d="M 74 25 V 33 M 95 54 H 103" stroke-width="2.2"/>
+    <path d="M 43 87 V 41 H 63 L 71 49" stroke-width="4.5"/>
+    <path d="M 43 60 H 67" stroke-width="4.5"/>
+    <path d="M 54 74 H 86" stroke-width="4.5"/>
+    <path d="M 54 86 H 74" stroke-width="4.5"/>
+  </g>
+  <path fill="#1C1917" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+</svg>
+              <span>Mono Ink</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2 class="panel-title">04 Scalability Test (16px to 128px)</h2>
+          <div class="scale-row">
+            <div class="sq-item">
+              <svg width="96" height="96" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Emblem — Light Surface (Proposed)</title>
+  <g fill="none" stroke="#142538" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+    <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+  </g>
+  <g fill="none" stroke="#A37B3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+    <path d="M 74 25 V 33 M 95 54 H 103"/>
+  </g>
+  <g fill="none" stroke="#142538" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 43 87 V 41 H 63 L 71 49"/>
+    <path d="M 43 60 H 67"/>
+    <path d="M 54 74 H 86"/>
+  </g>
+  <path fill="#A37B3E" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+  <path d="M 54 86 H 74" fill="none" stroke="#A37B3E" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
+              <span>96px</span>
+            </div>
+            <div class="sq-item">
+              <svg width="70" height="70" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Emblem — Light Surface (Proposed)</title>
+  <g fill="none" stroke="#142538" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+    <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+  </g>
+  <g fill="none" stroke="#A37B3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+    <path d="M 74 25 V 33 M 95 54 H 103"/>
+  </g>
+  <g fill="none" stroke="#142538" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 43 87 V 41 H 63 L 71 49"/>
+    <path d="M 43 60 H 67"/>
+    <path d="M 54 74 H 86"/>
+  </g>
+  <path fill="#A37B3E" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+  <path d="M 54 86 H 74" fill="none" stroke="#A37B3E" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
+              <span>70px</span>
+            </div>
+            <div class="sq-item">
+              <svg width="52" height="52" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Emblem — Light Surface (Proposed)</title>
+  <g fill="none" stroke="#142538" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+    <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+  </g>
+  <g fill="none" stroke="#A37B3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+    <path d="M 74 25 V 33 M 95 54 H 103"/>
+  </g>
+  <g fill="none" stroke="#142538" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 43 87 V 41 H 63 L 71 49"/>
+    <path d="M 43 60 H 67"/>
+    <path d="M 54 74 H 86"/>
+  </g>
+  <path fill="#A37B3E" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+  <path d="M 54 86 H 74" fill="none" stroke="#A37B3E" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
+              <span>52px</span>
+            </div>
+            <div class="sq-item">
+              <svg width="36" height="36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Emblem — Light Surface (Proposed)</title>
+  <g fill="none" stroke="#142538" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+    <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+  </g>
+  <g fill="none" stroke="#A37B3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+    <path d="M 74 25 V 33 M 95 54 H 103"/>
+  </g>
+  <g fill="none" stroke="#142538" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 43 87 V 41 H 63 L 71 49"/>
+    <path d="M 43 60 H 67"/>
+    <path d="M 54 74 H 86"/>
+  </g>
+  <path fill="#A37B3E" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+  <path d="M 54 86 H 74" fill="none" stroke="#A37B3E" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
+              <span>36px</span>
+            </div>
+            <div class="sq-item">
+              <svg width="60" height="60" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Square App Tile — Dark (Proposed)</title>
+  <rect x="2" y="2" width="124" height="124" rx="24" fill="#142538" stroke="#263D57" stroke-width="2"/>
+  <g transform="translate(12.8 12.8) scale(0.8)">
+    <g fill="none" stroke="#FAF7F2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="5"/>
+      <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.8"/>
+    </g>
+    <g fill="none" stroke="#CFA86A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+      <path d="M 74 25 V 33 M 95 54 H 103"/>
+    </g>
+    <g fill="none" stroke="#FAF7F2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 43 87 V 41 H 63 L 71 49"/>
+      <path d="M 43 60 H 67"/>
+      <path d="M 54 74 H 86"/>
+    </g>
+    <path fill="#CFA86A" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+    <path d="M 54 86 H 74" fill="none" stroke="#CFA86A" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
+              <span>App Tile</span>
+            </div>
+            <div class="sq-item">
+              <svg width="32" height="32" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Favicon 32px (Proposed)</title>
+  <rect width="32" height="32" rx="7" fill="#142538"/>
+  <g fill="none" stroke="#FAF7F2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 20 5.5 H 7.5 L 5.5 7.5 V 24.5 L 7.5 26.5 H 24.5 L 26.5 24.5 V 12" stroke-width="2.1"/>
+    <path d="M 16 5.5 V 3.5 M 5.5 16 H 3.5 M 16 26.5 V 28.5 M 26.5 16 H 28.5" stroke-width="1.5"/>
+    <path d="M 11 21.5 V 10.5 H 16.5 L 18.5 12.5" stroke-width="2.1"/>
+    <path d="M 11 15 H 17" stroke-width="2.1"/>
+    <path d="M 14 19 H 21.5" stroke-width="2.1"/>
+  </g>
+  <path fill="#CFA86A" d="M 20.5 12.2 L 23.3 15 L 20.5 17.8 L 17.7 15 Z"/>
+  <path d="M 14 22.5 H 19" fill="none" stroke="#CFA86A" stroke-width="2.1" stroke-linecap="round"/>
+</svg>
+              <span>Favicon 32px</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- 05 Color System + 06 Typography -->
+    <div class="two-col">
+      <section class="panel">
+        <h2 class="panel-title">05 Color System &amp; Psychology (WCAG 2.2 Checked)</h2>
+        <div class="swatch-grid">
+          <div class="swatch-card">
+            <div class="swatch-box" style="background: #142538;"></div>
+            <div class="swatch-name">Prussian Slate #142538</div>
+            <div class="swatch-role">Primary Architectural Anchor (14.54:1 on Vellum)</div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-box" style="background: #A37B3E;"></div>
+            <div class="swatch-name">Antique Brass #A37B3E</div>
+            <div class="swatch-role">Precision Instruments &amp; Gate Fulcrum (3.60:1 non-text; #87622A for text)</div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-box" style="background: #FAF7F2;"></div>
+            <div class="swatch-name">Alabaster Vellum #FAF7F2</div>
+            <div class="swatch-role">Paper Clarity &amp; Calm Light UX</div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-box" style="background: #0E1722;"></div>
+            <div class="swatch-name">Obsidian Drafting #0E1722</div>
+            <div class="swatch-role">Restrained Dark Workspace Shell (16.88:1 w/ Vellum)</div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-box" style="background: #2D6A7A;"></div>
+            <div class="swatch-name">Blueprint Teal #2D6A7A</div>
+            <div class="swatch-role">Provenance Trace &amp; Locator Links (#5FB3C8 on dark)</div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-box" style="background: #C24A32;"></div>
+            <div class="swatch-name">Vermilion Gate #C24A32</div>
+            <div class="swatch-role">Value Conflict / Critical Hold (#E26B52 on dark)</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">06 Typography &amp; Brand Voice</h2>
+        <div class="type-block">
+          <div class="type-label">Display &amp; Wordmark: IBM Plex Serif / Georgia</div>
+          <div class="type-serif">Pramrekha — Evidence before verdict.</div>
+        </div>
+        <div class="type-block">
+          <div class="type-label">Interface &amp; Body: Inter / Segoe UI</div>
+          <div class="type-sans">Preserves both claims, links exact locators, abstains when prerequisites fail.</div>
+        </div>
+        <div class="type-block">
+          <div class="type-label">Telemetry, Hashes &amp; Locators: IBM Plex Mono / Consolas</div>
+          <div class="type-mono">CLAIM_ID &middot; SHA-256 &middot; PAGE_BBOX &middot; UNIT_PINT &middot; GATE_UNRESOLVED</div>
+        </div>
+        <div class="guardrail">
+          <strong>Brand Guardrails:</strong>
+          No glowing brains, robot heads, generic shields, arbitrary confidence percentages, or automated truth verdicts.
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

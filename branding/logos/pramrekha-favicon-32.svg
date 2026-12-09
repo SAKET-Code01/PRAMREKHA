@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Favicon 32px (Proposed)</title>
+  <rect width="32" height="32" rx="7" fill="#142538"/>
+  <g fill="none" stroke="#FAF7F2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 20 5.5 H 7.5 L 5.5 7.5 V 24.5 L 7.5 26.5 H 24.5 L 26.5 24.5 V 12" stroke-width="2.1"/>
+    <path d="M 16 5.5 V 3.5 M 5.5 16 H 3.5 M 16 26.5 V 28.5 M 26.5 16 H 28.5" stroke-width="1.5"/>
+    <path d="M 11 21.5 V 10.5 H 16.5 L 18.5 12.5" stroke-width="2.1"/>
+    <path d="M 11 15 H 17" stroke-width="2.1"/>
+    <path d="M 14 19 H 21.5" stroke-width="2.1"/>
+  </g>
+  <path fill="#CFA86A" d="M 20.5 12.2 L 23.3 15 L 20.5 17.8 L 17.7 15 Z"/>
+  <path d="M 14 22.5 H 19" fill="none" stroke="#CFA86A" stroke-width="2.1" stroke-linecap="round"/>
+</svg>

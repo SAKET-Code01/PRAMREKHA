@@ -1,0 +1,4 @@
+﻿entity_id,predicate_id,value,unit,timestamp
+P-101,industrial:bearing-temperature,68,degC,2026-12-08T10:00:00Z
+P-101,industrial:bearing-temperature,92,degC,2026-12-08T10:00:00Z
+P-101,industrial:bearing-temperature,70,degC,

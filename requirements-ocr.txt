@@ -1,0 +1,5 @@
+# Optional local-only OCR. Install in addition to requirements.txt.
+# Versions checked against official package documentation on 9 Dec 2026.
+rapidocr==3.10.1
+onnxruntime==1.22.1
+pypdfium2==5.15.2

@@ -1,0 +1,3 @@
+﻿entity_id,predicate_id,value,unit,timestamp
+UI-101,industrial:temperature,20,degC,2026-12-09T10:00:00+05:30
+UI-101,industrial:temperature,25,degC,2026-12-09T10:00:00+05:30

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title">
+  <title id="title">PRAMREKHA Emblem Anatomy and Purpose Encoding (Proposed)</title>
+  <rect width="960" height="540" rx="16" fill="#FFFFFF" stroke="#E2DDD2" stroke-width="1.5"/>
+
+  <!-- Subtle Blueprint Drafting Grid centered behind emblem (center 480, 275) -->
+  <g stroke="#E9E4D8" stroke-width="1">
+    <line x1="330" y1="120" x2="630" y2="120"/>
+    <line x1="330" y1="180" x2="630" y2="180"/>
+    <line x1="330" y1="240" x2="630" y2="240"/>
+    <line x1="330" y1="300" x2="630" y2="300"/>
+    <line x1="330" y1="360" x2="630" y2="360"/>
+    <line x1="330" y1="420" x2="630" y2="420"/>
+    <line x1="360" y1="100" x2="360" y2="440"/>
+    <line x1="420" y1="100" x2="420" y2="440"/>
+    <line x1="480" y1="100" x2="480" y2="440"/>
+    <line x1="540" y1="100" x2="540" y2="440"/>
+    <line x1="600" y1="100" x2="600" y2="440"/>
+  </g>
+
+  <!-- Section Header -->
+  <text x="36" y="46" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" fill="#142538">01  EMBLEM ANATOMY &amp; PURPOSE ENCODING</text>
+
+  <!-- Blown-up Emblem (scale 2.3x -> 294x294, positioned at 333, 128; center = 480, 275) -->
+  <g transform="translate(333 128) scale(2.3)">
+    <g fill="none" stroke="#142538" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 80 20 H 28 L 20 28 V 100 L 28 108 H 100 L 108 100 V 48" stroke-width="4.5"/>
+      <path d="M 64 20 V 13 M 42 20 V 15 M 20 42 H 15 M 20 64 H 13 M 20 86 H 15 M 42 108 V 113 M 64 108 V 115 M 86 108 V 113 M 108 86 H 113 M 108 64 H 115" stroke-width="2.6"/>
+    </g>
+    <g fill="none" stroke="#A37B3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 74 29 H 33 L 29 33 V 95 L 33 99 H 95 L 99 95 V 54"/>
+      <path d="M 74 25 V 33 M 95 54 H 103"/>
+    </g>
+    <g fill="none" stroke="#142538" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 43 87 V 41 H 63 L 71 49"/>
+      <path d="M 43 60 H 67"/>
+      <path d="M 54 74 H 86"/>
+    </g>
+    <path fill="#A37B3E" fill-rule="evenodd" d="M 79 50.5 L 88.5 60 L 79 69.5 L 69.5 60 Z M 79 56.8 A 3.2 3.2 0 1 0 79 63.2 A 3.2 3.2 0 1 0 79 56.8 Z"/>
+    <path d="M 54 86 H 74" fill="none" stroke="#A37B3E" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Callout Leader Lines (coordinates mapped from 333 + x*2.3, 128 + y*2.3) -->
+  <g fill="none" stroke="#A37B3E" stroke-width="1.2">
+    <!-- 1. Datum Containment Frame & Vernier Ticks (top-left chamfer ~ 388, 183) -->
+    <polyline points="268,142 342,142 388,183"/>
+    <!-- 2. Provenance Spine & Document Folio (43,52 -> 432, 248) -->
+    <polyline points="268,262 365,262 432,262"/>
+    <!-- 3. Dual-Claim Evidence Ledger (54,74 -> 457, 298 & 64,86 -> 480, 326) -->
+    <polyline points="268,382 378,382 464,326"/>
+    <!-- 4. The Honest Gap (open portal ~ 558, 198) -->
+    <polyline points="692,142 615,142 555,204"/>
+    <!-- 5. Open Verification Rail & Witness Stops (74,29 -> 503, 195) -->
+    <polyline points="692,232 615,232 560,252"/>
+    <!-- 6. Brass Comparability Gate Fulcrum (right vertex ~ 530, 266) -->
+    <polyline points="692,322 605,322 532,266"/>
+    <!-- 7. Inner Verification Perimeter (bottom rail 80,99 -> 517, 356) -->
+    <polyline points="692,418 595,418 517,356"/>
+  </g>
+
+  <!-- Target Anchor Dots -->
+  <g fill="#A37B3E">
+    <circle cx="388" cy="183" r="3"/>
+    <circle cx="432" cy="262" r="3"/>
+    <circle cx="464" cy="326" r="3"/>
+    <circle cx="555" cy="204" r="3"/>
+    <circle cx="560" cy="252" r="3"/>
+    <circle cx="532" cy="266" r="3"/>
+    <circle cx="517" cy="356" r="3"/>
+  </g>
+
+  <!-- Left Column Callouts -->
+  <g font-family="'Inter', 'Segoe UI', sans-serif">
+    <text x="36" y="138" font-size="13" font-weight="700" fill="#1C1917">1. Datum Containment Frame</text>
+    <text x="36" y="156" font-size="11.5" fill="#525252">Orthographic square boundary with</text>
+    <text x="36" y="171" font-size="11.5" fill="#525252">ISO/ASME-style vernier datum ticks</text>
+
+    <text x="36" y="256" font-size="13" font-weight="700" fill="#1C1917">2. Provenance Spine &amp; Folio</text>
+    <text x="36" y="274" font-size="11.5" fill="#525252">Vertical &apos;P&apos; stem + chamfered sheet</text>
+    <text x="36" y="289" font-size="11.5" fill="#525252">anchoring claims to SHA-256 locators</text>
+
+    <text x="36" y="376" font-size="13" font-weight="700" fill="#1C1917">3. Dual-Claim Evidence Ledger</text>
+    <text x="36" y="394" font-size="11.5" fill="#525252">Stepped bars preserving raw claim</text>
+    <text x="36" y="409" font-size="11.5" fill="#525252">and normalized lineage side by side</text>
+  </g>
+
+  <!-- Right Column Callouts -->
+  <g font-family="'Inter', 'Segoe UI', sans-serif">
+    <text x="704" y="138" font-size="13" font-weight="700" fill="#1C1917">4. The Honest Gap</text>
+    <text x="704" y="156" font-size="11.5" fill="#525252">Deliberate upper-right portal:</text>
+    <text x="704" y="171" font-size="11.5" fill="#525252">abstain as UNRESOLVED when unsure</text>
+
+    <text x="704" y="226" font-size="13" font-weight="700" fill="#1C1917">5. Witness Terminal Stops</text>
+    <text x="704" y="244" font-size="11.5" fill="#525252">Perpendicular drafting stops holding</text>
+    <text x="704" y="259" font-size="11.5" fill="#525252">closure open until gate checks pass</text>
+
+    <text x="704" y="316" font-size="13" font-weight="700" fill="#1C1917">6. Comparability Gate Fulcrum</text>
+    <text x="704" y="334" font-size="11.5" fill="#525252">Hollow brass diamond testing unit,</text>
+    <text x="704" y="349" font-size="11.5" fill="#525252">time, identity, and scope prerequisites</text>
+
+    <text x="704" y="412" font-size="13" font-weight="700" fill="#1C1917">7. Brass Verification Rail</text>
+    <text x="704" y="430" font-size="11.5" fill="#525252">Separates raw ingested records from</text>
+    <text x="704" y="445" font-size="11.5" fill="#525252">reason-coded assessment &amp; review</text>
+  </g>
+</svg>
